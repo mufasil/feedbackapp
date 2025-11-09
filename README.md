@@ -1,4 +1,4 @@
-# Next.js Feedback Feature (TypeScript + Zod)
+# Next.js Feedback Feature
 
 Minimal, production-friendly feedback feature using Next.js App Router, MongoDB (mongoose),
 TypeScript, and Zod validation.
@@ -22,4 +22,3 @@ Run:
 - `npm run dev`
 - `npm run test` (runs vitest)
 
-Note: Do not commit `.env.local`.
